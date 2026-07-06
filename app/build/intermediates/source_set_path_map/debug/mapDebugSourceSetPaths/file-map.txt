@@ -1,0 +1,65 @@
+com.example.documentupload.app-ui-release-0 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/023e53da49bf4dda3c6eb8818feff3d5/transformed/ui-release/res
+com.example.documentupload.app-camera-camera2-1.5.3-1 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/04c3816ea564a5a00cf475a93db9bc9b/transformed/camera-camera2-1.5.3/res
+com.example.documentupload.app-emoji2-views-helper-1.3.0-2 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/0a4848a7afe5c2eda46f6347cc23973d/transformed/emoji2-views-helper-1.3.0/res
+com.example.documentupload.app-camera-video-1.5.3-3 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/178792169d16eafdcda7fa94052a256a/transformed/camera-video-1.5.3/res
+com.example.documentupload.app-ui-tooling-preview-release-4 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/1a0813078891ba8911abff594a813d34/transformed/ui-tooling-preview-release/res
+com.example.documentupload.app-camera-core-1.5.3-5 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/1c8f161e84fe9ad8e40a69dbd1c927af/transformed/camera-core-1.5.3/res
+com.example.documentupload.app-activity-ktx-1.9.1-6 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/1fe5656e108686da0813ca1da0828439/transformed/activity-ktx-1.9.1/res
+com.example.documentupload.app-animation-release-7 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/221b91f8b8e28f950d312b8024020de0/transformed/animation-release/res
+com.example.documentupload.app-lifecycle-runtime-release-8 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/2252b64e873aebf177540e60d1271cfc/transformed/lifecycle-runtime-release/res
+com.example.documentupload.app-ui-unit-release-9 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/23de6589bcff7ae40b7865a2c69dfdaa/transformed/ui-unit-release/res
+com.example.documentupload.app-ui-tooling-data-release-10 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/24d36697329d97cc519467e5e440e528/transformed/ui-tooling-data-release/res
+com.example.documentupload.app-lifecycle-livedata-2.8.4-11 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/273379fedeefa92afbfe355d41bcc993/transformed/lifecycle-livedata-2.8.4/res
+com.example.documentupload.app-camera-view-1.5.3-12 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/2d19bd7e070e79568854b6893ec09aef/transformed/camera-view-1.5.3/res
+com.example.documentupload.app-core-1.13.1-13 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/2d9c8b62e5c519d70743fbc3e8483748/transformed/core-1.13.1/res
+com.example.documentupload.app-material-icons-extended-release-14 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/2e3b2d9e1a179a482702d36ea3ec8484/transformed/material-icons-extended-release/res
+com.example.documentupload.app-appcompat-1.6.1-15 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/2fea61ffc1d2e9eb020d2a96366dfbb4/transformed/appcompat-1.6.1/res
+com.example.documentupload.app-startup-runtime-1.1.1-16 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/360eca6a81561cb47b06a477259da3ce/transformed/startup-runtime-1.1.1/res
+com.example.documentupload.app-foundation-layout-release-17 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/3b51cfbb8c4b7b17399081df320620d4/transformed/foundation-layout-release/res
+com.example.documentupload.app-lifecycle-viewmodel-release-18 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/3c12d08fedc31992b671d656091e7473/transformed/lifecycle-viewmodel-release/res
+com.example.documentupload.app-ui-text-release-19 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/420d6f460c1925f71e6e6345ea7e1126/transformed/ui-text-release/res
+com.example.documentupload.app-lifecycle-viewmodel-ktx-2.8.4-20 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/4c7cf6e7690c0c2d2856d1661c9ef12e/transformed/lifecycle-viewmodel-ktx-2.8.4/res
+com.example.documentupload.app-customview-poolingcontainer-1.0.0-21 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/5228b4a47d7430df21b5ac9e2fa0c1a4/transformed/customview-poolingcontainer-1.0.0/res
+com.example.documentupload.app-featurecombinationquery-1.5.3-22 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/52f03eedcf603c88202a2995166f02e8/transformed/featurecombinationquery-1.5.3/res
+com.example.documentupload.app-ui-geometry-release-23 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/543eed9dc44b26e88ae6d74f42e7e39f/transformed/ui-geometry-release/res
+com.example.documentupload.app-tracing-1.2.0-24 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/6306bba65e9422215cfe408bb7eaf68f/transformed/tracing-1.2.0/res
+com.example.documentupload.app-material3-release-25 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/6c85de2d3c496954130afc0f76cbc0cb/transformed/material3-release/res
+com.example.documentupload.app-foundation-release-26 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/791cadaf81e07767c84f2c68bd177259/transformed/foundation-release/res
+com.example.documentupload.app-core-ktx-1.13.1-27 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/7ae1e6c94b7ce4571d67c5c712742f9f/transformed/core-ktx-1.13.1/res
+com.example.documentupload.app-exifinterface-1.4.2-28 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/7da664ae6e593f92bc455facea72f208/transformed/exifinterface-1.4.2/res
+com.example.documentupload.app-tracing-ktx-1.2.0-29 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/8ebcce5289b86865287fe2083f674f3b/transformed/tracing-ktx-1.2.0/res
+com.example.documentupload.app-material-release-30 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/8ed8da2739036c15f6ae900e45ea76c9/transformed/material-release/res
+com.example.documentupload.app-profileinstaller-1.3.1-31 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/956eadd96091ed570c61ed094878d1a2/transformed/profileinstaller-1.3.1/res
+com.example.documentupload.app-savedstate-ktx-1.2.1-32 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/96100f847d724cc815ce64046788a69e/transformed/savedstate-ktx-1.2.1/res
+com.example.documentupload.app-ui-test-manifest-1.6.8-33 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/966e72a280e07c6ebd4d93080b1f5882/transformed/ui-test-manifest-1.6.8/res
+com.example.documentupload.app-appcompat-resources-1.6.1-34 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/98b62f0184a90decab3b85c7abba497b/transformed/appcompat-resources-1.6.1/res
+com.example.documentupload.app-lifecycle-runtime-compose-release-35 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/9b28816f2ce1b16e4bea1991a93cf919/transformed/lifecycle-runtime-compose-release/res
+com.example.documentupload.app-ui-graphics-release-36 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/a4de7c43bbf848a1eb7cada9157cb6d1/transformed/ui-graphics-release/res
+com.example.documentupload.app-material-icons-core-release-37 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/a61cce3e1f3c375455fb85a513e7ad6e/transformed/material-icons-core-release/res
+com.example.documentupload.app-core-runtime-2.2.0-38 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/abe73df4b76d5283f6ca74fb88283ec1/transformed/core-runtime-2.2.0/res
+com.example.documentupload.app-activity-compose-1.9.1-39 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/ae86c73fa6ce72e7aea4c4b898223ffe/transformed/activity-compose-1.9.1/res
+com.example.documentupload.app-lifecycle-process-2.8.4-40 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/b1619aedebe5a5fb530720717fdda16e/transformed/lifecycle-process-2.8.4/res
+com.example.documentupload.app-ui-util-release-41 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/b2faa463671e670a739b1feec705ba86/transformed/ui-util-release/res
+com.example.documentupload.app-activity-1.9.1-42 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/bfc8c031fa9645f45c691c0ebb010c17/transformed/activity-1.9.1/res
+com.example.documentupload.app-animation-core-release-43 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/c15782a7d24788543f124f40a9f964d9/transformed/animation-core-release/res
+com.example.documentupload.app-runtime-release-44 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/c8717720de2ed8cb4982dde054b8a4b5/transformed/runtime-release/res
+com.example.documentupload.app-savedstate-1.2.1-45 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/ca5288116790a3d5c42ed9e6781d1226/transformed/savedstate-1.2.1/res
+com.example.documentupload.app-lifecycle-runtime-ktx-release-46 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/cf288fd8b06a5d7aace08694037ce47a/transformed/lifecycle-runtime-ktx-release/res
+com.example.documentupload.app-emoji2-1.3.0-47 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/d0835aabf3db8950d79265c42e596579/transformed/emoji2-1.3.0/res
+com.example.documentupload.app-lifecycle-livedata-core-2.8.4-48 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/d677932c103615a6ffbb2f72d7d34c4d/transformed/lifecycle-livedata-core-2.8.4/res
+com.example.documentupload.app-material-ripple-release-49 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/daf76bc4b365b743de12d11087f9604f/transformed/material-ripple-release/res
+com.example.documentupload.app-annotation-experimental-1.4.1-50 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/dde96dfa67cdcbdce8f05d42bdef6ee4/transformed/annotation-experimental-1.4.1/res
+com.example.documentupload.app-runtime-saveable-release-51 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/de95843e53da969dc34c98b3309e937f/transformed/runtime-saveable-release/res
+com.example.documentupload.app-coil-base-2.6.0-52 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/e0bc3c3363f8862cd574b46dc6bc372d/transformed/coil-base-2.6.0/res
+com.example.documentupload.app-lifecycle-viewmodel-compose-release-53 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/e3798450d0e1317c37699b95afda83d2/transformed/lifecycle-viewmodel-compose-release/res
+com.example.documentupload.app-fragment-1.3.6-54 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/e54e06813d8daf013f5b620fb85a4960/transformed/fragment-1.3.6/res
+com.example.documentupload.app-ui-tooling-release-55 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/f1fd64c730894a9042d57d560b71fe0f/transformed/ui-tooling-release/res
+com.example.documentupload.app-lifecycle-livedata-core-ktx-2.8.4-56 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/f3522fe1d654ccd3adc7a24e46eace10/transformed/lifecycle-livedata-core-ktx-2.8.4/res
+com.example.documentupload.app-lifecycle-viewmodel-savedstate-2.8.4-57 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/fce27e02cf1745a446d2602a82956713/transformed/lifecycle-viewmodel-savedstate-2.8.4/res
+com.example.documentupload.app-camera-lifecycle-1.5.3-58 /Users/rakeshsharma/.gradle/caches/9.0.0/transforms/fd6e53b4df2a3b48703899ddd65d9fd9/transformed/camera-lifecycle-1.5.3/res
+com.example.documentupload.app-resValues-59 /Users/rakeshsharma/AndroidProjects/Document Upload/app/build/generated/res/resValues/debug
+com.example.documentupload.app-packageDebugResources-60 /Users/rakeshsharma/AndroidProjects/Document Upload/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.documentupload.app-packageDebugResources-61 /Users/rakeshsharma/AndroidProjects/Document Upload/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.documentupload.app-debug-62 /Users/rakeshsharma/AndroidProjects/Document Upload/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.documentupload.app-debug-63 /Users/rakeshsharma/AndroidProjects/Document Upload/app/src/debug/res
+com.example.documentupload.app-main-64 /Users/rakeshsharma/AndroidProjects/Document Upload/app/src/main/res

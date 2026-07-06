@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="status_pending">#FFF9A825</color>
+    <color name="status_success">#FF2E7D32</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Document Upload</string>
+    <string name="content_desc_camera">Capture document</string>
+    <string name="content_desc_captured_image">Captured document image</string>
+    <string name="content_desc_close_camera">Close camera</string>
+    <string name="content_desc_delete_image">Delete image</string>
+    <string name="content_desc_pending">Pending</string>
+    <string name="content_desc_skip">Skip this document</string>
+    <string name="content_desc_skipped">Skipped</string>
+    <string name="content_desc_upload">Upload document</string>
+    <string name="content_desc_uploaded">Uploaded</string>
+    <string name="label_captured_count">%1$d / %2$d captured</string>
+    <string name="label_min_required">Min %1$d required</string>
+    <string name="msg_all_done">All required documents have been uploaded.</string>
+    <string name="msg_camera_permission_required">Camera permission is required to capture documents.</string>
+    <string name="msg_max_reached">Maximum number of images already captured for this document.</string>
+    <string name="msg_upload_current_first">Please upload %1$s before selecting another document.</string>
+    <string name="msg_upload_failed">Failed to upload %1$s. Please try again.</string>
+    <string name="msg_upload_success">%1$s uploaded successfully.</string>
+    <style name="Theme.DocumentUpload" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_500
+color purple_700
+color status_pending
+color status_success
+color teal_200
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string content_desc_camera
+string content_desc_captured_image
+string content_desc_close_camera
+string content_desc_delete_image
+string content_desc_pending
+string content_desc_skip
+string content_desc_skipped
+string content_desc_upload
+string content_desc_uploaded
+string label_captured_count
+string label_min_required
+string msg_all_done
+string msg_camera_permission_required
+string msg_max_reached
+string msg_upload_current_first
+string msg_upload_failed
+string msg_upload_success
+style Theme.DocumentUpload
+xml file_paths
